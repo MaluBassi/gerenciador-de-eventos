@@ -1,0 +1,21 @@
+{
+  "name": "gerenciador-eventos-api",
+  "version": "1.0.0",
+  "description": "API RESTful para gerenciamento de eventos simples.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "api",
+    "restful",
+    "nodejs",
+    "express"
+  ],
+  "author": "Seu Grupo",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
